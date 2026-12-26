@@ -1,0 +1,6 @@
+{
+  "name": "Night Derby 4v4",
+  "description": "A silent, floodlit 2D top-down 4v4 arcade football game featuring Fenerbahçe, Galatasaray, and Real Madrid with authentic kits, smart AI, and tactical hero slow-motion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
